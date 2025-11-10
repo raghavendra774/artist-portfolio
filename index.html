@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Portfolio - Creative Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Subtle Background Pattern -->
+    <div class="bg-pattern"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" data-aos="fade-right">ARTIST</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#featured" class="nav-link">Featured</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Two Versions -->
+    <!-- Version A: Full-screen painting hero (uncomment to use) -->
+    <section id="hero" class="hero hero-fullscreen">
+        <div class="hero-painting-bg">
+            <div class="hero-frame-wrapper">
+                <div class="hero-painting-frame">
+                    <div class="hero-frame-matting">
+                        <img src="images/5Tigers2.jpg" alt="Five Tigers" class="hero-painting-image">
+                    </div>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content-fullscreen">
+            <!-- Minimal text - less distracting -->
+            <h1 class="hero-title-fullscreen" data-aos="fade-up" data-aos-delay="400">
+                <span class="title-word">Five Tigers</span>
+            </h1>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="800">
+            <div class="scroll-text">Scroll</div>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Version B: Large hero with painting (comment out Version A and uncomment this to use) -->
+    <!--
+    <section id="hero" class="hero hero-large">
+        <div class="hero-content">
+            <div class="hero-painting-wrapper" data-aos="fade-up" data-aos-duration="1200">
+                <div class="hero-painting-container">
+                    <img src="images/5Tigers2.jpg" alt="Five Tigers" class="hero-painting-main">
+                </div>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                <span class="title-word">Creative</span>
+                <span class="title-word">Art Designer</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Transforming visions into visual masterpieces</p>
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="600">
+                <a href="#gallery" class="cta-button">Explore My Work</a>
+                <a href="#contact" class="cta-button-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="800">
+            <div class="scroll-text">Scroll</div>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+    -->
+
+    <!-- Featured Work Section - Masterpiece with Zoom Effect -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Featured Masterpiece</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="featured-work">
+                <div class="featured-image-wrapper" data-aos="zoom-in" data-aos-duration="1500">
+                    <div class="featured-painting-frame">
+                        <div class="featured-frame-matting">
+                            <div class="featured-image-container" id="masterpieceZoom">
+                                <img src="images/5Tigers2.jpg" alt="Five Tigers - Best Work" class="featured-image">
+                                <div class="image-badge">Featured</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-content" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+                    <h3 class="featured-title">Five Tigers</h3>
+                    <p class="featured-year">2024</p>
+                    <p class="featured-description">
+                        This exceptional piece represents the pinnacle of artistic achievement, 
+                        showcasing mastery in composition, color theory, and emotional depth. 
+                        The five tigers symbolize strength, courage, and artistic vision, 
+                        captured in a moment of powerful beauty.
+                    </p>
+                    <div class="featured-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Medium</span>
+                            <span class="detail-value">Digital Art</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Dimensions</span>
+                            <span class="detail-value">Custom</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Status</span>
+                            <span class="detail-value">Signature Work</span>
+                        </div>
+                    </div>
+                    <a href="#gallery" class="view-more-btn">View More Works →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">02</span>
+                <h2 class="section-title">About the Artist</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image-wrapper" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="image-container">
+                        <img src="images/profilePic.jpg" alt="Artist Profile" class="about-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <p class="about-intro">
+                        Passionate visual artist with a unique perspective on design and creativity. 
+                        Specializing in digital art, illustration, and creative design that tells stories 
+                        and evokes emotions.
+                    </p>
+                    <p class="about-description">
+                        My work blends traditional artistic principles with modern digital techniques, 
+                        creating pieces that resonate with audiences and push creative boundaries. 
+                        Every piece is crafted with attention to detail and a commitment to artistic excellence.
+                    </p>
+                    <div class="skills">
+                        <div class="skill-item" data-aos="fade-up" data-aos-delay="100">
+                            <span class="skill-name">Digital Art</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+                            <span class="skill-name">Illustration</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item" data-aos="fade-up" data-aos-delay="300">
+                            <span class="skill-name">Creative Design</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item" data-aos="fade-up" data-aos-delay="400">
+                            <span class="skill-name">Visual Storytelling</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Horizontal Scroll with Wooden Frames -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Art Gallery</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="painting-frame" data-painting="0" data-aos="fade-up" data-aos-duration="800">
+                    <div class="frame-matting">
+                        <img src="images/5Tigers2.jpg" alt="Five Tigers" class="painting-image">
+                    </div>
+                </div>
+                <div class="painting-frame" data-painting="1" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="frame-matting">
+                        <img src="images/SnapInsta.to_503983179_1226878365407780_2229773594317144965_n.jpg" alt="Creative Vision" class="painting-image">
+                    </div>
+                </div>
+                <div class="painting-frame" data-painting="2" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="frame-matting">
+                        <img src="images/SnapInsta.to_515536501_632958205811006_157904060191942362_n.jpg" alt="Abstract Dreams" class="painting-image">
+                    </div>
+                </div>
+                <div class="painting-frame" data-painting="3" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="frame-matting">
+                        <img src="images/SnapInsta.to_515564449_602329422502351_1156378248496495118_n.jpg" alt="Color Symphony" class="painting-image">
+                    </div>
+                </div>
+                <div class="painting-frame" data-painting="4" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="frame-matting">
+                        <img src="images/SnapInsta.to_515726993_24904486102488059_2453228310660400589_n.jpg" alt="Modern Expression" class="painting-image">
+                    </div>
+                </div>
+                <div class="painting-frame" data-painting="5" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="frame-matting">
+                        <img src="images/SnapInsta.to_517091632_1006889804664436_844588848480289926_n.jpg" alt="Visual Poetry" class="painting-image">
+                    </div>
+                </div>
+                <div class="painting-frame" data-painting="6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="frame-matting">
+                        <img src="images/SnapInsta.to_525324115_682163274830048_6849408299504030852_n.jpg" alt="Artistic Journey" class="painting-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="contact-content" data-aos="fade-up" data-aos-delay="200">
+                <p class="contact-text">Interested in collaborating or commissioning a piece? I'd love to hear from you!</p>
+                <div class="contact-methods">
+                    <div class="contact-method" data-aos="fade-up" data-aos-delay="100">
+                        <div class="contact-icon-wrapper">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <h4>Email</h4>
+                        <p>artist@portfolio.com</p>
+                    </div>
+                    <div class="contact-method" data-aos="fade-up" data-aos-delay="200">
+                        <div class="contact-icon-wrapper">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-method" data-aos="fade-up" data-aos-delay="300">
+                        <a href="https://www.instagram.com/egart_2025?igsh=MTZ4eXlrYnZyajh2ZQ==" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <div class="contact-icon-wrapper">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </div>
+                            <h4>Instagram</h4>
+                            <p>@egart_2025</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">×</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous painting">‹</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next painting">›</button>
+        <div class="lightbox-content">
+            <div class="lightbox-image-wrapper">
+                <img src="" alt="" class="lightbox-image" id="lightboxImage">
+            </div>
+            <div class="lightbox-details">
+                <h3 class="lightbox-title" id="lightboxTitle"></h3>
+                <p class="lightbox-year" id="lightboxYear"></p>
+                <p class="lightbox-medium" id="lightboxMedium"></p>
+                <p class="lightbox-description" id="lightboxDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Artist Portfolio. All rights reserved.</p>
+            <p class="footer-tagline">Crafted with passion and creativity</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
